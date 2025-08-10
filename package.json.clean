@@ -117,10 +117,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yourusername/beer-pixel-game.git"
+    "url": "git+https://github.com/RastaJelen/beer-pixel-game.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/beer-pixel-game/issues"
+    "url": "https://github.com/RastaJelen/beer-pixel-game/issues"
   },
-  "homepage": "https://github.com/yourusername/beer-pixel-game#readme"
+  "homepage": "https://github.com/RastaJelen/beer-pixel-game#readme"
 }
