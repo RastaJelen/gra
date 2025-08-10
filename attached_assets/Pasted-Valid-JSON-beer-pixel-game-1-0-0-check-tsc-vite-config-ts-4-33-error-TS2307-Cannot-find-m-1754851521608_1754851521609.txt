@@ -1,0 +1,61 @@
+Valid JSON
+
+> beer-pixel-game@1.0.0 check
+> tsc
+
+
+
+vite.config.ts:4:33 - error TS2307: Cannot find module '@replit/vite-plugin-runtime-error-modal' or its cor
+responding type declarations.                                                                              
+4 import runtimeErrorOverlay from "@replit/vite-plugin-runtime-error-modal";
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+vite.config.ts:13:24 - error TS2307: Cannot find module '@replit/vite-plugin-cartographer' or its correspon
+ding type declarations.                                                                                    
+13           await import("@replit/vite-plugin-cartographer").then((m) =>
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+Found 2 errors in the same file, starting at: vite.config.ts:4
+
+
+> beer-pixel-game@1.0.0 build
+> vite build && esbuild server/index.ts --platform=node --packages=external --bundle --format=esm --outdir=
+dist                                                                                                       
+failed to load config from /home/rastajelen/BrewPixel/BrewPixel/vite.config.ts
+error during build:
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@replit/vite-plugin-runtime-error-modal' imported from /
+home/rastajelen/BrewPixel/BrewPixel/vite.config.ts.timestamp-1754851406674-8be50cbc496fe.mjs                   at Object.getPackageJSONURL (node:internal/modules/package_json_reader:255:9)
+    at packageResolve (node:internal/modules/esm/resolve:767:81)
+    at moduleResolve (node:internal/modules/esm/resolve:853:18)
+    at defaultResolve (node:internal/modules/esm/resolve:983:11)
+    at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:801:12)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:725:25)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:708:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:309:38)
+    at #link (node:internal/modules/esm/module_job:208:49)
+[1] 6580
+
+> beer-pixel-game@1.0.0 start
+> NODE_ENV=production node dist/index.js
+
+node:internal/modules/cjs/loader:1372
+  throw err;
+  ^
+
+Error: Cannot find module '/home/rastajelen/BrewPixel/BrewPixel/dist/index.js'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1369:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+    at Module._load (node:internal/modules/cjs/loader:1179:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:152:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v24.4.1
+[1]+  Exit 1                  npm start
+curl: (7) Failed to connect to localhost port 5000 after 3 ms: Couldn't connect to server
